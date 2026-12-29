@@ -19,6 +19,8 @@ Turn any AI-planned day into a **calm, visual, draggable color-block timeline** 
 
 ## Quick Connect (Zero Auth)
 
+[![Add to Claude](https://img.shields.io/badge/Add%20to%20Claude-1--click%20MCP%20Connector-D97757?style=for-the-badge)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Day%20Planner%20App&connectorUrl=https%3A%2F%2Fwww.dayplannerapp.com%2Fapi%2Fmcp)
+
 Add this remote MCP server to **Claude**, **Cursor**, **Antigravity**, or any Streamable HTTP MCP client:
 
 ```json
