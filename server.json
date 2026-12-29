@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.arianbahrami/dayplanner-mcp",
   "title": "Day Planner App — Visual Daily Planner",
-  "description": "Free visual daily planner MCP server. Let any AI agent turn a human's day into calm, draggable color blocks with a shareable interactive URL (no API key required) or sync directly to their phone.",
+  "description": "Free visual daily planner MCP: turn any day into draggable color blocks with a shareable URL.",
   "version": "1.0.0",
   "websiteUrl": "https://www.dayplannerapp.com/agents",
   "repository": {
