@@ -10,7 +10,9 @@ Turn any AI-planned day into a **calm, visual, draggable color-block timeline** 
 - **Agent Docs (`llms.txt`):** https://www.dayplannerapp.com/llms.txt
 - **OpenAPI 3.1 Spec:** https://www.dayplannerapp.com/openapi.json
 - **Setup & Personal Tokens:** https://www.dayplannerapp.com/agents
-- **Glama MCP Connector:** [Day Planner App on Glama](https://glama.ai/mcp/connectors/io.github.arianbahrami/dayplanner-mcp) (browse tools, score & test online in MCP Inspector)
+- **Glama MCP Connector:** [Day Planner App on Glama](https://glama.ai/mcp/connectors/com.dayplannerapp/day-planner-app-visual-daily-planner) (browse tools, score & test online in MCP Inspector)
+
+[![Day Planner App MCP connector](https://glama.ai/mcp/connectors/com.dayplannerapp/day-planner-app-visual-daily-planner/badges/score.svg)](https://glama.ai/mcp/connectors/com.dayplannerapp/day-planner-app-visual-daily-planner)
 - **Official MCP Registry:** `io.github.arianbahrami/dayplanner-mcp`
 
 ---
