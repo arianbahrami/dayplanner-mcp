@@ -1,0 +1,41 @@
+{
+  "name": "dayplanner-mcp",
+  "version": "1.0.1",
+  "description": "Free MCP server & Agent Skill for visual daily planning with draggable color blocks, shareable timelines, and optional personal calendar sync.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "dayplanner-mcp": "./bin/dayplanner-mcp.mjs"
+  },
+  "files": [
+    "bin/dayplanner-mcp.mjs",
+    "skills/day-planner/SKILL.md",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "daily-planner",
+    "day-planner",
+    "schedule",
+    "time-blocking",
+    "productivity",
+    "agent-skill",
+    "claude",
+    "chatgpt"
+  ],
+  "homepage": "https://www.dayplannerapp.com/agents",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arianbahrami/dayplanner-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/arianbahrami/dayplanner-mcp/issues"
+  }
+}
