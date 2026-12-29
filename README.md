@@ -69,14 +69,14 @@ Alternatively, generate a free personal Bearer token at https://www.dayplannerap
 
 ### Local `stdio` Bridge (for stdio-only MCP clients)
 
-No build step or dependencies required (Node 18+):
+Published on npm ([`dayplanner-mcp`](https://www.npmjs.com/package/dayplanner-mcp)) — zero dependencies, Node 18+:
 
 ```json
 {
   "mcpServers": {
     "day-planner": {
       "command": "npx",
-      "args": ["-y", "github:arianbahrami/dayplanner-mcp"]
+      "args": ["-y", "dayplanner-mcp"]
     }
   }
 }
