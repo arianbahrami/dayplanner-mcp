@@ -5,7 +5,7 @@
   "type": "module",
   "license": "MIT",
   "bin": {
-    "dayplanner-mcp": "./bin/dayplanner-mcp.mjs"
+    "dayplanner-mcp": "bin/dayplanner-mcp.mjs"
   },
   "files": [
     "bin/dayplanner-mcp.mjs",
@@ -33,7 +33,7 @@
   "homepage": "https://www.dayplannerapp.com/agents",
   "repository": {
     "type": "git",
-    "url": "https://github.com/arianbahrami/dayplanner-mcp.git"
+    "url": "git+https://github.com/arianbahrami/dayplanner-mcp.git"
   },
   "bugs": {
     "url": "https://github.com/arianbahrami/dayplanner-mcp/issues"
